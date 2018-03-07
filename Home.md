@@ -1,2 +1,2 @@
 Welcome to the research wiki!
-![](https://i.imgur.com/ANB928W.gifv)
+https://i.imgur.com/ANB928W.gifv
